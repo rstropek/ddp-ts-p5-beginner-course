@@ -55,9 +55,14 @@ questions:
     answers:
       - expect: correct
         answer: "the newest click is missing, so the display is one click behind because it draws before adding the new position"
-      - expect: partial
+      - expect: correct
         answer: "the protocol shown is always one click behind"
       - expect: partial
         answer: "the update and drawing statements are in the wrong order"
       - expect: incorrect
         answer: "the protocol stays empty forever because assigning after text deletes the entire string"
+      # What the user sees, in other words and without the reason.
+      - expect: correct
+        answer: |
+          the last click isn't there yet, you only see it after you click
+          again

@@ -92,7 +92,9 @@ questions:
 
       - `correct`   - both numbers right: 40 wide, 70 tall (order may be
                       stated in words either way, as long as 40 is the width
-                      and 70 the height).
+                      and 70 the height). Code such as `rect(x, y, 40, 70)`
+                      counts too; the question asks for two numbers, so a
+                      missing semicolon never matters.
       - `partial`   - the multiply-by-10 rule is right but only one number
                       is correct, or width and height are swapped.
       - `incorrect` - anything else, e.g. 4 and 7 unchanged or added

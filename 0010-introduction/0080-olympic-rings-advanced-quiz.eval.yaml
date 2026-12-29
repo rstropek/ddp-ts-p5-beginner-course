@@ -100,6 +100,11 @@ questions:
       - expect: incorrect
         answer: |
           copy the blue ring code and paste it where the red circle was
+      # names one part of the pattern (arcs)
+      - expect: correct
+        answer: |
+          you see that a ring is made of a few arcs, and then you build the
+          red one the same way
 
   - question: careful-fixing
     answers:

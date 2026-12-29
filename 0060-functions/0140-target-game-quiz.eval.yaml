@@ -77,6 +77,10 @@ questions:
         answer: |
           beim ablegen muss der ganze kreis rein, also muss der abstand plus
           sein eigener radius noch unter dem zielradius bleiben.
+      # Everyday wording, the edge and the point test stay unsaid.
+      - expect: correct
+        answer: |
+          all of the circle has to be in the target, not only the middle of it
       # Names the two shapes, no reason for the added radius.
       - expect: partial
         answer: |

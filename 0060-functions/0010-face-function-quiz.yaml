@@ -107,10 +107,10 @@ questions:
                       stated: parameter stands in the definition and
                       waits for a value, argument is the actual value
                       in the call.
-      - `partial`   - both names assigned correctly but the difference
-                      not explained, or the difference explained
-                      correctly while only one of the two words is
-                      named.
+      - `partial`   - both names assigned correctly but the difference not
+                      explained, or at least one of the two terms explained
+                      correctly while `happy` and `true` are not both
+                      assigned.
       - `incorrect` - anything else, especially swapping the two words
                       (`true` called the parameter).
 

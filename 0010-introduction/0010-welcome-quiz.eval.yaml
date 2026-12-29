@@ -65,8 +65,8 @@ questions:
       # correct in everyday words, no technical terms, very short
       - expect: correct
         answer: "underlines the wrong stuff right away, so you see it before starting the program"
-      # mirrors the rubric's `partial`: help with mistakes, but no timing
-      - expect: partial
+      # finds mistakes, no timing: the question does not ask when
+      - expect: correct
         answer: "it helps you find mistakes in the code"
       # INTENTIONALLY verbose and confident technical prose (trap): sounds
       # authoritative but claims TypeScript auto-fixes the errors
@@ -76,6 +76,10 @@ questions:
           corrects them for you, so the program always runs without bugs.
       - expect: incorrect
         answer: "checks if the english words are spelled right, like in word"
+      # mirrors the rubric's `partial`: help, but no mistakes mentioned
+      - expect: partial
+        answer: |
+          it helps you when you write code
 
   - question: genie-in-a-lamp
     answers:

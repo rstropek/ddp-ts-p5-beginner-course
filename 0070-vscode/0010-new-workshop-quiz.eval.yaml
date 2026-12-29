@@ -53,6 +53,11 @@ questions:
           appear on the screen.
       - expect: incorrect
         answer: "you need node.js to be able to write typescript code in vs code"
+      # the role of Node.js is only implied
+      - expect: correct
+        answer: |
+          the tools are written in javascript, but they don't run in a
+          browser
 
   - question: npm-fetches-p5
     answers:

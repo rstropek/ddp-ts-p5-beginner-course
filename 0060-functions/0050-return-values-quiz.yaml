@@ -181,10 +181,11 @@ questions:
       text in a small box when you type the call or point the mouse at
       it, the same box you already know from `random` and `circle`.
 
-      - `correct`   - both halves: the meaning of the parameters
-                      (inclusive/exclusive) cannot be expressed by the
-                      types, AND the editor shows the text while typing
-                      or hovering ("Tooltip" / "kleines Fenster" count).
+      - `correct`   - both halves: the types cannot express what the
+                      parameters mean (naming one bound, for example that
+                      max is never reached, is enough), AND the editor shows
+                      the text while typing or hovering ("Tooltip" /
+                      "kleines Fenster" count).
       - `partial`   - only one half, e.g. explains that the comment
                       documents the bounds but says nothing about the
                       editor box.

@@ -123,9 +123,9 @@ questions:
       woven ring appears several times in the code, as arcs, with other
       rings drawn in between. The red ring must follow the same pattern.
 
-      - `correct`   - the working rings show the pattern to copy, and says
-                      what the pattern is (the ring is drawn in several
-                      pieces/arcs, with other rings in between).
+      - `correct`   - the working rings show the pattern to copy, and names
+                      at least one part of it (the ring is drawn in several
+                      pieces/arcs, or other rings are drawn in between).
       - `partial`   - "they show how it's done" or "you can copy them"
                       without saying what the pattern is.
       - `incorrect` - anything else, e.g. the blue ring's code can replace

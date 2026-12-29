@@ -137,12 +137,11 @@ questions:
       round, and nothing moves the origin down, so only one visible
       row of circles remains (drawn many times).
 
-      - `correct`   - all rows land on top of each other / only one
-                      row is visible AND the reason: nothing moves
-                      the origin down between rows.
-      - `partial`   - says the rows are all in the same place
-                      without the origin reason, or says the pattern
-                      stays in the first row without why.
+      - `correct`   - all rows land on top of each other / only one row is
+                      visible. The reason (nothing moves the origin down) is
+                      a bonus, the question only asks for the picture.
+      - `partial`   - names the reason (the origin never moves down) without
+                      saying what the pattern looks like.
       - `incorrect` - anything else, e.g. the pattern moves
                       diagonally, or the loop becomes infinite.
 
@@ -189,13 +188,12 @@ questions:
       come, so the conditions know when to stop. The actual drawing
       position lives in the origin, moved by the translate calls.
 
-      - `correct`   - they count the progress / decide when the loop
-                      stops, while translate carries the position
-                      ("they're just counters, the origin does the
-                      moving" counts).
-      - `partial`   - says they are counters or control the loop
-                      without contrasting with where the position
-                      lives.
+      - `correct`   - they count how far the loops have come / decide when
+                      or how often the loops run. That translate carries the
+                      position ("they're just counters, the origin does the
+                      moving") is a bonus.
+      - `partial`   - only says that they get bigger in every round, without
+                      saying what the loops need them for.
       - `incorrect` - anything else, e.g. they secretly set the
                       circle position, or they are unnecessary and
                       could be deleted without replacement.

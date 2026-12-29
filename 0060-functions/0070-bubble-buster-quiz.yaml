@@ -103,12 +103,14 @@ questions:
       diameter / 2. Without the division the accepted area is twice as
       wide, so clicks clearly outside a bubble already pop it.
 
-      - `correct`   - says the comparison now uses the diameter instead of
-                      the radius, so the hit area is too big (twice as
-                      wide) and clicks outside the bubble count as hits.
-      - `partial`   - says bubbles pop too easily or from too far away
-                      without naming the radius/diameter mix-up, or names
-                      the mix-up without saying what the player notices.
+      - `correct`   - says clicks next to / outside a bubble pop it too, or
+                      the area that counts as a hit is too big. Naming the
+                      radius/diameter mix-up is a bonus, the question only
+                      asks what changed for the player.
+      - `partial`   - only says the game got easier or bubbles pop too
+                      easily, without the clicks outside or the bigger area,
+                      or names the mix-up without saying what the player
+                      notices.
       - `incorrect` - anything else, e.g. the area gets smaller, nothing
                       changes, or the function now always returns true.
 

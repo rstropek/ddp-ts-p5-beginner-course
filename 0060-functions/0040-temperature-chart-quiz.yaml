@@ -96,12 +96,13 @@ questions:
       different data, so the array of twelve numbers travels in and the
       same function can draw Linz or Johannesburg.
 
-      - `correct`   - says the bars depend on the data handed in, so
-                      one function serves any city, AND that the other
-                      three always paint the same picture.
-      - `partial`   - only one half, e.g. "so you can pass Linz or
-                      Johannesburg" without saying the other three need
-                      nothing from outside.
+      - `correct`   - says the bars depend on the data handed in / are
+                      different for every city, so one function can draw any
+                      city. That the other three always paint the same
+                      picture is a bonus.
+      - `partial`   - only says that the other three need nothing from
+                      outside, without saying what the parameter is good
+                      for.
       - `incorrect` - anything else, e.g. because it is the longest
                       function, or because it is called first in
                       `setup`.
@@ -212,9 +213,9 @@ questions:
                       be changed when the layout changes, or that the
                       loop keeps labels and bars in step because both
                       use the same formula.
-      - `partial`   - says a loop is shorter or less typing without the
-                      change-and-break idea or the fitting-together
-                      idea.
+      - `partial`   - says a loop is shorter, less typing, or better style
+                      without the change-and-break idea or the
+                      fitting-together idea.
       - `incorrect` - anything else, e.g. hand-typed numbers would not
                       compile, or a loop runs faster.
 

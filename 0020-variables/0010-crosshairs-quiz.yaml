@@ -162,12 +162,12 @@ questions:
       The name is an agreement with p5.js; `mousemoved` is a function p5.js
       never calls, and a wrongly named function produces no error message.
 
-      - `correct`   - points at the name/spelling (missing capital M) AND
-                      says p5.js never calls a function with the wrong name
-                      (any wording: "the program doesn't know it should run
-                      it").
-      - `partial`   - spots the wrong name but cannot say why nothing
-                      happens.
+      - `correct`   - points at the name/spelling (missing capital M, it
+                      must be `mouseMoved`). That p5.js never calls a
+                      function with the wrong name is a bonus, the question
+                      only asks what is wrong.
+      - `partial`   - says p5.js never calls the function, without noticing
+                      that the name is spelled wrong.
       - `incorrect` - anything else, e.g. blaming the background line or a
                       missing semicolon.
 

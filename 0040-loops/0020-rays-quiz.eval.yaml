@@ -76,11 +76,11 @@ questions:
           die variable wird bei jedem frame neu mit 0 erstellt. sie muss
           außerhalb von draw deklariert werden, damit der wert erhalten
           bleibt.
-      # One half: reset observation without the global idea.
-      - expect: partial
+      # The reset without the fix: the question only asks why.
+      - expect: correct
         answer: |
           rayColor is always 0 at the start of every frame
-      # One half: the rule without the mechanism.
+      # The fix without the mechanism.
       - expect: partial
         answer: |
           you have to declare it globally
@@ -109,7 +109,7 @@ questions:
         answer: |
           mouseMoved läuft nur bei mausbewegung. draw läuft ständig, darum
           ändert sich die farbe auch wenn die maus still steht.
-      # One half only.
+      # Facts about one function, no link to the color or a resting mouse.
       - expect: partial
         answer: |
           because draw runs 60 times per second
@@ -124,6 +124,10 @@ questions:
         answer: |
           draw is faster at drawing lines, mouseMoved would be too slow for
           60 rays.
+      # One side with its consequence for the color is enough.
+      - expect: correct
+        answer: |
+          with mouseMoved the color would stop when i don't move the mouse
 
   - question: gradient-position
     answers:

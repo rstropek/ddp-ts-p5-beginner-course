@@ -123,15 +123,17 @@ questions:
       file, where the cut starts (x and y in pixels of the file) and how big
       the cut is (width and height).
 
-      - `correct`   - says the first four describe the place and size on the
-                      canvas AND the last four describe the place and size of
-                      the window inside the file. Everyday wording counts
-                      ("where it lands on screen", "which part is cut out").
-      - `partial`   - names both groups but describes only position and not
-                      size, or explains one group right and leaves the other
-                      vague.
+      - `correct`   - says the first four describe where the picture goes on
+                      the canvas AND the last four describe which part of
+                      the file is cut out. Everyday wording counts ("on
+                      screen", "which piece of the sheet"). That each group
+                      also holds a size is a bonus.
+      - `partial`   - explains one group right and leaves the other vague,
+                      or explains only some of the numbers instead of the
+                      two groups of four.
       - `incorrect` - anything else, especially the two groups swapped (file
-                      first, canvas second).
+                      first, canvas second), or the last four read as a zoom
+                      factor.
 
       Feedback: name the order plainly, canvas first (where and how big it is
       drawn), file second (which window is cut out).

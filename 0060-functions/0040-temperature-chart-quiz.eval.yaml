@@ -48,8 +48,8 @@ questions:
           die anderen drei malen immer das gleiche bild. drawTemperatures
           bekommt die zwölf zahlen rein, damit dieselbe funktion linz oder
           johannesburg zeichnen kann.
-      # Reuse half only, nothing about the other three.
-      - expect: partial
+      # What the parameter is good for, nothing about the other three.
+      - expect: correct
         answer: |
           so you can hand it AVG_TEMP_LINZ or AVG_TEMP_JOHANNESBURG
       # Other-three half only.

@@ -108,10 +108,11 @@ questions:
       Expected: TypeScript watches the code while you type and warns you
       about many mistakes before you even run the program.
 
-      - `correct`   - warns about / points out mistakes in the code, before
-                      running it or while typing.
-      - `partial`   - knows TypeScript helps find mistakes but not when
-                      (nothing about "while typing" or "before running").
+      - `correct`   - finds / warns about / points out mistakes in the code.
+                      That it does so while typing or before running is a
+                      bonus.
+      - `partial`   - only says TypeScript helps you write code, without
+                      mentioning mistakes.
       - `incorrect` - anything else, e.g. TypeScript fixes mistakes by
                       itself, or it checks the spelling of English words.
 

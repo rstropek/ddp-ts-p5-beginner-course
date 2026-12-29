@@ -92,9 +92,11 @@ questions:
       directly on the computer, outside any browser. Node.js is what runs
       JavaScript outside the browser.
 
-      - `correct`   - says the tools are JavaScript programs that run outside
-                      the browser and that Node.js is what runs them there
-                      (wording like "on the computer itself" counts).
+      - `correct`   - says the tools are JavaScript programs that run
+                      outside the browser (wording like "on the computer
+                      itself" counts). That Node.js is what runs them there
+                      may stay unsaid, the question already says they need
+                      it.
       - `partial`   - says only that Node.js runs JavaScript outside the
                       browser, with no link to the tools needing it; or says
                       only that the tools need Node.js, with no reason.

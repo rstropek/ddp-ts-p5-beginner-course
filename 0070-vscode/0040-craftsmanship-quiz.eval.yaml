@@ -162,6 +162,10 @@ questions:
           starter project, so every file is already formatted the moment you
           save it. Running npm run format before handing in does exactly the
           same thing twice and is a waste of time.
+      # One side of the difference is enough, it implies the other one.
+      - expect: correct
+        answer: |
+          no, when you save only the file you have open gets formatted
 
   - question: why-clean-before-handing-in
     answers:

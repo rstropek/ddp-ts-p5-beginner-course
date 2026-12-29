@@ -68,8 +68,9 @@ questions:
 
       - `correct`   - the two elements in the right order AND the
                       length 2.
-      - `partial`   - the elements right but the length wrong or
-                      missing, or length 2 with the order reversed.
+      - `partial`   - the elements right but the length wrong or missing, or
+                      length 2 ("two elements" counts) with the order
+                      reversed.
       - `incorrect` - anything else, e.g. only 9 because push
                       replaces, or an error because the array is
                       const.

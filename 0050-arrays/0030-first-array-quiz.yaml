@@ -138,13 +138,12 @@ questions:
       value right at the declaration, so a split like this needs
       let.
 
-      - `correct`   - says the value comes later / is assigned in
-                      setup, and a const cannot be assigned after
-                      its declaration.
-      - `partial`   - only one half: "const can't be changed" without
-                      connecting it to the late assignment, or "the
-                      value is only known once setup runs" without
-                      the const rule.
+      - `correct`   - says the value comes later / is assigned in setup and
+                      not in the declaration. The const rule itself may stay
+                      unsaid, the question already implies it.
+      - `partial`   - "const can't be changed" without connecting it to the
+                      late assignment, or only "the word is random now"
+                      without saying when the value is set.
       - `incorrect` - anything else, e.g. let is faster, or the
                       false claim that random's result cannot be
                       stored in a const (a const initialized with
@@ -170,12 +169,11 @@ questions:
       (outside every function) so setup can assign it and guess can
       read it.
 
-      - `correct`   - says the variable is local to setup / other
-                      functions can't see it, and the fix is a
-                      global declaration.
-      - `partial`   - names the visibility problem without the fix,
-                      or says "declare it outside" without saying
-                      why guess fails.
+      - `correct`   - says the variable is local to setup / only exists in
+                      setup / other functions can't see it. The fix (declare
+                      it globally) is a bonus, the question only asks why.
+      - `partial`   - says "declare it outside" without saying why guess
+                      fails.
       - `incorrect` - anything else, e.g. random must not be called
                       in setup, or guess runs before setup so the
                       value is missing.

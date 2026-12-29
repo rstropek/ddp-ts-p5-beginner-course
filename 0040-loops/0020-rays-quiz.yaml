@@ -151,14 +151,11 @@ questions:
       Only a global variable, declared outside every function, keeps
       its value from one frame to the next.
 
-      - `correct`   - the variable restarts at 0 each frame ("draw
-                      resets it every time" counts) AND the fix or
-                      contrast: it must be global / outside the
-                      functions to survive.
-      - `partial`   - only one half: says it resets each frame
-                      without the global idea, or says it must be
-                      global without explaining what goes wrong
-                      inside draw.
+      - `correct`   - the variable restarts at 0 each frame ("draw resets it
+                      every time" counts). The fix (declare it globally) is
+                      a bonus, the question only asks why.
+      - `partial`   - says it must be global without explaining what goes
+                      wrong inside draw.
       - `incorrect` - anything else, e.g. blames the % 360, or says
                       let is not allowed inside draw.
 
@@ -177,11 +174,13 @@ questions:
       60 times per second no matter what, so the color keeps cycling
       on its own.
 
-      - `correct`   - mouseMoved only runs on movement AND draw runs
-                      all the time / ~60 times per second ("the color
-                      would stop when you stop moving" counts).
-      - `partial`   - only one half: what mouseMoved does or what
-                      draw does, without the contrast.
+      - `correct`   - says the color has to keep changing while the mouse
+                      rests. One side is enough: mouseMoved only runs on
+                      movement, so the color would stop, or draw runs all
+                      the time, even without mouse movement.
+      - `partial`   - only states what one of the two functions does,
+                      without saying what that means for the color or for a
+                      resting mouse.
       - `incorrect` - anything else, e.g. mouseMoved can't contain
                       loops, or draw is needed for mouseX to work.
 

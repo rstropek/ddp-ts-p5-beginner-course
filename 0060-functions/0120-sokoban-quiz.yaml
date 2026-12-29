@@ -163,11 +163,11 @@ questions:
       would make the canvas too narrow whenever a later row is wider,
       so part of the level would be cut off.
 
-      - `correct`   - says the rows can be of different length AND
-                      that the canvas must fit the widest one.
-      - `partial`   - says rows differ in length without the canvas
-                      consequence, or says the canvas would be too
-                      small without saying that rows differ.
+      - `correct`   - says the rows can be of different length / another row
+                      can be longer than the first one. The consequence for
+                      the canvas is a bonus.
+      - `partial`   - says the canvas would be too small without saying that
+                      rows differ.
       - `incorrect` - anything else, e.g. maxWidth counts the rows,
                       or it is needed because the level grows while
                       the game runs.

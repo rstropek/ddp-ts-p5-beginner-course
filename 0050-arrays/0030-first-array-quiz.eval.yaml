@@ -97,7 +97,7 @@ questions:
       - expect: partial
         answer: |
           const can't be changed
-      # Random half without the const rule.
+      # Random, but nothing about when the value is set.
       - expect: partial
         answer: |
           because the word is random now
@@ -107,6 +107,10 @@ questions:
       - expect: incorrect
         answer: |
           let is just the newer keyword, const is old-fashioned.
+      # Late assignment, the const rule stays unsaid.
+      - expect: correct
+        answer: |
+          because it only gets its value later in setup
 
   - question: global-trap
     answers:
@@ -119,8 +123,8 @@ questions:
           die variable ist dann lokal in setup. guess ist eine andere
           funktion und sieht sie nicht. sie muss ausserhalb aller
           funktionen deklariert werden.
-      # Problem without fix.
-      - expect: partial
+      # Problem without fix: the question only asks why.
+      - expect: correct
         answer: |
           guess can't see variables from setup
       # Fix without reason.
@@ -133,6 +137,10 @@ questions:
       - expect: incorrect
         answer: |
           random isn't allowed inside setup, only in draw.
+      # The scope idea in everyday words.
+      - expect: correct
+        answer: |
+          the variable lives only inside the setup function
 
   - question: adapt-length
     answers:

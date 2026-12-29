@@ -136,14 +136,12 @@ questions:
       loop finishes, so they must be converted and drawn after the
       loop.
 
-      - `correct`   - says the last pair has no space/separator
-                      after it, so its circle is never triggered
-                      inside the loop ("the buffer still holds the
-                      last number" counts as the same idea).
-      - `partial`   - says the loop misses the last circle without
-                      the separator reasoning, or explains the
-                      buffer leftover without connecting it to the
-                      drawing.
+      - `correct`   - says the last pair has no space/separator after it, so
+                      its circle is never triggered inside the loop. "The
+                      buffer still holds the last number / digits at the
+                      end" counts as the same idea on its own, without the
+                      space or the drawing.
+      - `partial`   - says the loop misses the last circle without a reason.
       - `incorrect` - anything else, e.g. the loop condition is off
                       by one and should be <=, or the last circle
                       is outside the canvas.

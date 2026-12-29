@@ -186,8 +186,9 @@ questions:
       programmer fixes them by hand.
 
       - `correct`   - says the semicolon is formatting / a safe automatic
-                      fix AND that `var` and `==` are rule violations the
-                      tool reports for the student to fix by hand.
+                      fix AND that `var` and `==` are rule violations or a
+                      change to the code that the student fixes by hand.
+                      Naming only one of `var` and `==` is enough.
       - `partial`   - only one half, for example says the tool fixes
                       formatting automatically without saying who fixes the
                       rest, or says "you have to fix those yourself" with no
@@ -212,9 +213,10 @@ questions:
       project in one go. Files you edited without saving properly, or files
       you never opened, are covered only by the command.
 
-      - `correct`   - says saving covers only the file you are working on /
-                      that one file AND that `npm run format` covers the
-                      whole project / all files.
+      - `correct`   - says the classmate is wrong AND names the difference
+                      in reach. One side is enough: saving covers only the
+                      file you are working on, or `npm run format` covers
+                      the whole project / all files.
       - `partial`   - says the classmate is wrong but explains only that the
                       command is safer, without the one-file versus
                       whole-project difference.

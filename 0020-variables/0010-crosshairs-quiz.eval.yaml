@@ -43,11 +43,15 @@ questions:
     answers:
       - expect: correct
         answer: "it has to be mouseMoved with a capital M. p5 doesnt recognize mousemoved so it never calls it"
-      - expect: partial
+      - expect: correct
         answer: "mousemoved is spelled wrong, use mouseMoved"
       # Knowing the symptom but blaming another line is confidently wrong.
       - expect: incorrect
         answer: "background clears the event before the circle can appear; delete that first line"
+      # Effect without the cause: the wrong name is not noticed.
+      - expect: partial
+        answer: |
+          p5 never runs this function
 
   - question: background-erases
     answers:

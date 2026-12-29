@@ -182,11 +182,11 @@ questions:
       screen — the display is one click behind, because the text is drawn
       before the new position is added to the variable.
 
-      - `correct`   - the newest click is missing / the display is one
-                      click behind AND the order reason (drawn before
-                      extended).
+      - `correct`   - the newest click is missing / the display is one click
+                      behind. The reason (drawn before extended) is a bonus,
+                      the question only asks what the user sees.
       - `partial`   - says the order is wrong without describing what the
-                      user sees, or describes the lag without the reason.
+                      user sees.
       - `incorrect` - anything else, e.g. the protocol stays empty
                       forever, or the circles disappear.
 

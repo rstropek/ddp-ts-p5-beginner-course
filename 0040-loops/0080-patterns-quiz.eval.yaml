@@ -70,8 +70,8 @@ questions:
         answer: |
           man sieht nur eine zeile. pop stellt immer denselben ursprung
           wieder her und nichts schiebt ihn nach unten.
-      # Picture without reason.
-      - expect: partial
+      # Picture without reason: the question only asks for the picture.
+      - expect: correct
         answer: |
           you would only see one row of circles
       # Reason without picture.
@@ -87,6 +87,10 @@ questions:
         answer: |
           the pattern would move diagonally because only the inner
           translate is left.
+      # Everyday wording, no reason.
+      - expect: correct
+        answer: |
+          the rows are all drawn over each other
 
   - question: local-triangle
     answers:
@@ -124,8 +128,8 @@ questions:
         answer: |
           x und y sind nur zähler für die abbruchbedingung. die echte
           position steckt im ursprung, den translate verschiebt.
-      # Counter role without the contrast.
-      - expect: partial
+      # Counter role without translate: the question only asks for the job.
+      - expect: correct
         answer: |
           they control how often the loops run
       - expect: incorrect
@@ -145,6 +149,10 @@ questions:
           and when the canvas is full, and that's what x and y count. they
           are odometers, not coordinates, even though their values happen
           to match the distance walked.
+      # Describes the update, not the job.
+      - expect: partial
+        answer: |
+          they get bigger in every round
 
   - question: negative-start
     answers:

@@ -50,7 +50,7 @@ questions:
           man vergleicht jetzt mit dem durchmesser statt mit dem radius. der
           trefferbereich ist doppelt so gross, also platzen blasen auch wenn
           man daneben klickt.
-      # Symptom only, the radius/diameter mix-up is not named.
+      # Vague: nothing about clicks outside or a bigger hit area.
       - expect: partial
         answer: |
           the bubbles pop way too easily
@@ -66,6 +66,10 @@ questions:
         answer: |
           nothing changes for the player, diameter and radius both describe the
           size of the circle.
+      # What the player notices, without the radius/diameter mix-up.
+      - expect: correct
+        answer: |
+          you can click a bit next to a bubble and it still pops
 
   - question: early-return-draw
     answers:

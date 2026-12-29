@@ -150,12 +150,13 @@ questions:
       CIRCLE_RADIUS behind its center, and that point must still stay
       within TARGET_RADIUS, so the whole circle is inside.
 
-      - `correct`   - contrasts a point with a whole circle and says
-                      the extra radius covers the far edge of the
-                      filled circle, so all of it fits inside.
-      - `partial`   - says the second test is circle-in-circle without
-                      saying why the radius is added, or explains only
-                      the point test.
+      - `correct`   - says the whole filled circle must fit inside the target,
+                      not only its center ("the whole circle has to be
+                      inside" is enough). The far edge and the contrast to
+                      the mouse pointer as a single point are a bonus.
+      - `partial`   - only says "circle in circle", without saying that the
+                      whole circle must fit, or explains only the point
+                      test.
       - `incorrect` - anything else, for example the extra radius is a
                       tolerance that makes scoring easier, both lines
                       do the same thing, or the distance is measured

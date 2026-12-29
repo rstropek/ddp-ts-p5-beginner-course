@@ -105,8 +105,8 @@ questions:
           weil die zeilen unterschiedlich lang sein können. der canvas wird
           aus maxWidth berechnet, sonst wäre er zu schmal für die längste
           zeile.
-      # Observation without the canvas consequence.
-      - expect: partial
+      # Reason without the canvas consequence.
+      - expect: correct
         answer: |
           because the rows can have different lengths
       # Consequence without saying why the first row is not enough.
@@ -121,6 +121,10 @@ questions:
         answer: |
           the level gets wider while you play, so the code has to check the
           width again and again.
+      # Everyday wording of the same reason.
+      - expect: correct
+        answer: |
+          maybe the third row is longer than the first
 
   - question: switch-default
     answers:

@@ -102,11 +102,12 @@ questions:
       - `correct`   - the split named correctly AND the rule in any
                       wording ("changes each time" versus "always the
                       same" counts).
-      - `partial`   - the split named correctly without the rule, or
-                      the rule stated correctly while the three values
-                      are sorted the wrong way or not sorted at all.
-      - `incorrect` - anything else, especially making `diceSize` a
-                      parameter as well, or claiming a function cannot
+      - `partial`   - the split named correctly without the rule, or the
+                      rule stated correctly while the three values are
+                      sorted the wrong way (for example `diceSize` as a
+                      second parameter) or not sorted at all.
+      - `incorrect` - neither the split nor the rule is right, for example
+                      all three as parameters, or claiming a function cannot
                       read a constant from the top of the file.
 
       Feedback: state that `dice` is the parameter and the other two
@@ -126,9 +127,10 @@ questions:
       it to decide which dots appear. Values flow down the chain of
       calls.
 
-      - `correct`   - the whole chain in order, setup to `drawDomino`
-                      to `drawDice`, with the value handed over as an
-                      argument at each step.
+      - `correct`   - the whole chain in order, setup to `drawDomino` to
+                      `drawDice`, with the value handed on. Saying
+                      "argument" once, or "gives it on", is enough. How
+                      `drawDice` picks the dots is a bonus.
       - `partial`   - one step of the chain named, for example setup
                       hands it to `drawDomino` and nothing more, or the
                       chain named in the wrong order.
